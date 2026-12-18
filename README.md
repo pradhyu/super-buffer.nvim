@@ -1,6 +1,6 @@
-# 🛡️ `buffer-buddy.nvim`
+# 🛡️ `super-buffer.nvim`
 
-Comprehensive buffer & workspace companion for Neovim: Tab workspace buffer scoping, intelligent hygiene sweepers, text transformation toolkit, local & global buffer pinning, floating scratchpads, in-memory snapshots, disk diffing, and buffer inspection.
+Comprehensive buffer & workspace companion for Neovim (`require("buffer_buddy")`): Tab workspace buffer scoping, intelligent hygiene sweepers, text transformation toolkit, local & global buffer pinning, floating scratchpads, in-memory snapshots, disk diffing, and buffer inspection.
 
 ---
 
@@ -36,8 +36,9 @@ Using **`lazy.nvim`**:
 
 ```lua
 {
-  "pradhyu/buffer-buddy.nvim",
-  dir = "~/git/neovim-config-spec/buffer-buddy", -- Local development
+  "pradhyu/super-buffer.nvim",
+  -- dir = "~/git/super-buffer.nvim", -- Local development
+  main = "buffer_buddy",
   event = "VeryLazy",
   opts = {
     tab_scoping = true,         -- Enable tab workspace buffer isolation
