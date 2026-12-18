@@ -54,6 +54,7 @@ M.defaults = {
       "snacks_layout_box",
       "snacks_dashboard",
       "bufferbuddy_hud",
+      "bufferbuddy_help",
       "bufferbuddy_scratch_picker",
       "help",
       "qf",

@@ -254,6 +254,18 @@ end, {
   desc = "Toggle buffer breadcrumbs winbar: :BufferBreadcrumbToggle",
 })
 
+vim.api.nvim_create_user_command("BufferHelp", function()
+  bb.help()
+end, {
+  desc = "Open colorful BufferBuddy interactive cheatsheet: :BufferHelp",
+})
+
+vim.api.nvim_create_user_command("BufferBuddyHelp", function()
+  bb.help()
+end, {
+  desc = "Open colorful BufferBuddy interactive cheatsheet: :BufferBuddyHelp",
+})
+
 -- =============================================================================
 -- Default Keymaps
 -- =============================================================================
@@ -309,4 +321,6 @@ if config.options.default_keymaps then
   map("n", "<leader>bs", function() bb.select_scratchpad() end, { desc = "BufferBuddy: Open Scratchpad" })
   map("n", "<leader>bc", function() bb.close_current() end, { desc = "BufferBuddy: Close Current Safely" })
   map("n", "<leader>bu", function() bb.close_tab_unmodified() end, { desc = "BufferBuddy: Sweep Tab Unmodified" })
+  map("n", "<leader>B?", function() bb.help() end, { desc = "BufferBuddy: Interactive Help Cheatsheet" })
+  map("n", "<leader>b?", function() bb.help() end, { desc = "BufferBuddy: Interactive Help Cheatsheet" })
 end

@@ -8,6 +8,7 @@ local diff = require("buffer_buddy.core.diff")
 local inspector = require("buffer_buddy.core.inspector")
 local scratchpad = require("buffer_buddy.core.scratchpad")
 local hud = require("buffer_buddy.ui.hud")
+local cheatsheet = require("buffer_buddy.ui.cheatsheet")
 local scratch_picker = require("buffer_buddy.ui.scratch_picker")
 local tab_picker = require("buffer_buddy.ui.tab_picker")
 local statusline = require("buffer_buddy.ui.statusline")
@@ -145,6 +146,8 @@ M.select_scratchpad = scratch_picker.open
 -- =============================================================================
 M.get_info = inspector.get_info
 M.open_hud = hud.open
+M.help = cheatsheet.toggle
+M.open_help = cheatsheet.open
 M.statusline = statusline.get
 M.statusline_workspace = statusline.get_workspace
 M.toggle_breadcrumbs = breadcrumbs.toggle
